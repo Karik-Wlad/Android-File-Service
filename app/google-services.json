@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "324408090772",
+    "project_id": "fileserviceproject",
+    "storage_bucket": "fileserviceproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324408090772:android:e66889af9f61abeec2d481",
+        "android_client_info": {
+          "package_name": "com.example.videoreminder"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "324408090772-kh2jcleit1icf044bur986hj11lik1of.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.videoreminder",
+            "certificate_hash": "721262679be43f3c829c5e5e0082345c494005fa"
+          }
+        },
+        {
+          "client_id": "324408090772-9us0edtsr5tih7ejg2s5ta3doqmp2q36.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWHC3l6ZV_txFtblrRCGNFjf8sG-XHNuI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "324408090772-9us0edtsr5tih7ejg2s5ta3doqmp2q36.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
